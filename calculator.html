@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Range Estimator — AeroField Drone Tech</title>
+    <meta
+      name="description"
+      content="Interactive drone flight time and distance calculator for Class 9 students using battery capacity, current draw, cruising speed, and safety reserve."
+    />
+    <meta property="og:title" content="Range Estimator — AeroField Drone Tech" />
+    <meta
+      property="og:description"
+      content="Interactive drone flight time and distance calculator for Class 9 students using battery capacity, current draw, cruising speed, and safety reserve."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/index.html" class="brand-mark">AeroField</a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="/index.html" class="nav-link">Home</a>
+          <a href="/use-cases.html" class="nav-link">Use Cases</a>
+          <a href="/calculator.html" class="nav-link active" aria-current="page">Calculator</a>
+          <a href="/about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="header-action">
+          <a href="/use-cases.html" class="btn btn-secondary btn-sm">Explore Uses</a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            data-mobile-menu-toggle
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Open navigation menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav id="mobile-nav" class="mobile-nav-drawer" aria-label="Mobile navigation">
+      <a href="/index.html">Home</a>
+      <a href="/use-cases.html">Use Cases</a>
+      <a href="/calculator.html" class="active" aria-current="page">Calculator</a>
+      <a href="/about.html">About</a>
+      <a href="/use-cases.html" class="btn btn-secondary">Explore Uses</a>
+    </nav>
+
+    <main>
+      <section class="page-hero topo-band">
+        <div class="container">
+          <div class="page-hero-inner">
+            <div class="meta-line">
+              <span>Interactive Physics Tool</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>Battery Capacity, Speed &amp; Safety Reserve</span>
+            </div>
+            <h1>Drone Range Estimator</h1>
+            <p class="hero-lead">
+              Adjust battery size, current draw, cruising speed, and safety reserve to see how long a drone can stay airborne—and why pilots never plan to drain a battery down to zero.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="calc-layout">
+            <!-- Left / Top Stage: Visualizer + Results + Formula Steps -->
+            <div class="calc-stage">
+              <div class="flight-visualizer">
+                <div class="visualizer-head">
+                  <h3>Animated Flight-Path Indicator</h3>
+                  <span class="mono-num" style="font-size: 0.9rem; color: var(--accent-delivery); font-weight: 500;" data-viz-distance>14.40 km max usable path</span>
+                </div>
+
+                <div class="visualizer-canvas-box">
+                  <svg
+                    viewBox="0 0 760 176"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    role="img"
+                    aria-label="Scaled curved flight path diagram showing launch pad, animated drone mid-flight, and estimated safe distance marker"
+                  >
+                    <!-- Horizon ground strip -->
+                    <line x1="28" y1="138" x2="732" y2="138" stroke="#BCC8BA" stroke-width="2" />
+                    <g stroke="#CFD8CE" stroke-width="1">
+                      <line x1="68" y1="132" x2="68" y2="144" />
+                      <line x1="223" y1="134" x2="223" y2="142" />
+                      <line x1="379" y1="134" x2="379" y2="142" />
+                      <line x1="534" y1="134" x2="534" y2="142" />
+                      <line x1="690" y1="132" x2="690" y2="144" />
+                    </g>
+
+                    <!-- Dynamic Curved Trajectory -->
+                    <path
+                      data-viz-line
+                      d="M 68 138 Q 140 44 212 138"
+                      stroke="#0F5C99"
+                      stroke-width="2.6"
+                      stroke-dasharray="7 6"
+                    />
+
+                    <!-- Launch Pad -->
+                    <circle cx="68" cy="138" r="7" fill="#1B6B44" />
+                    <text x="68" y="162" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#415148">Launch (0 km)</text>
+
+                    <!-- Estimated Endpoint Dot -->
+                    <circle data-viz-end-dot cx="212" cy="138" r="7" fill="#0F5C99" stroke="#FFFFFF" stroke-width="2" />
+                    <text x="690" y="162" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="11" fill="#5C6D63">Scale reference</text>
+
+                    <!-- Animated Drone Group -->
+                    <g data-viz-drone style="transform: translate(140px, 82px);">
+                      <line x1="-18" y1="-6" x2="18" y2="-6" stroke="#14221B" stroke-width="2.5" stroke-linecap="round" />
+                      <rect x="-8" y="-6" width="16" height="10" rx="3" fill="#1B6B44" />
+                      <line x1="-14" y1="-10" x2="-22" y2="-10" stroke="#0F5C99" stroke-width="2" stroke-linecap="round" />
+                      <line x1="14" y1="-10" x2="22" y2="-10" stroke="#0F5C99" stroke-width="2" stroke-linecap="round" />
+                      <path d="M-5 4 L-9 10 M5 4 L9 10" stroke="#14221B" stroke-width="1.6" stroke-linecap="round" />
+                    </g>
+                  </svg>
+                </div>
+
+                <!-- Battery Allocation Split Bar -->
+                <div class="flight-progress-track" aria-hidden="true">
+                  <div class="flight-progress-usable" data-bar="usable" style="width: 80%;"></div>
+                  <div class="flight-progress-reserve" data-bar="reserve" style="width: 20%;"></div>
+                </div>
+                <div class="progress-legend">
+                  <span data-legend="usable">Usable mission energy: 80% (24.0 min)</span>
+                  <span style="color: var(--accent-amber); font-weight: 600;" data-legend="reserve">Safety reserve: 20% (2,400 mAh)</span>
+                </div>
+              </div>
+
+              <!-- Result Cards -->
+              <div class="result-grid" aria-live="polite">
+                <div class="result-card agri">
+                  <span class="result-label">Estimated Flight Time</span>
+                  <span class="result-value" data-result="time">24.0 min</span>
+                  <span class="result-sub" data-result="time-sub">Out of 30.0 min total theoretical time</span>
+                </div>
+                <div class="result-card delivery">
+                  <span class="result-label">Estimated Distance</span>
+                  <span class="result-value" data-result="distance">14.40 km</span>
+                  <span class="result-sub" data-result="distance-sub">Approx. 7.20 km one-way safe radius</span>
+                </div>
+                <div class="result-card amber">
+                  <span class="result-label">Remaining Reserve</span>
+                  <span class="result-value" data-result="reserve">2,400 mAh</span>
+                  <span class="result-sub" data-result="reserve-sub">20% kept aside for safe landing</span>
+                </div>
+              </div>
+
+              <!-- Step-by-Step Formula Breakdown -->
+              <div class="formula-box">
+                <h3>How These Numbers Were Calculated</h3>
+                <div class="formula-line">
+                  <span class="formula-name">1. Total theoretical flight time = Battery capacity ÷ Current consumption</span>
+                  <span class="formula-expr" data-formula="1">12,000 mAh / 24,000 mA = 0.500 hours (30.0 min)</span>
+                </div>
+                <div class="formula-line">
+                  <span class="formula-name">2. Usable flight time = Flight time × (1 − Reserve percentage ÷ 100)</span>
+                  <span class="formula-expr" data-formula="2">0.500 h × (1 − 20/100) = 0.400 hours (24.0 min)</span>
+                </div>
+                <div class="formula-line">
+                  <span class="formula-name">3. Estimated flight distance = Drone speed × Usable flight time</span>
+                  <span class="formula-expr" data-formula="3">36 km/h × 0.400 h = 14.40 km</span>
+                </div>
+              </div>
+
+              <!-- Theoretical Estimate Disclaimer -->
+              <div class="disclaimer-note" role="note">
+                <strong>Important Note: Theoretical Estimates Only</strong>
+                These calculations assume perfectly calm air, steady cruising speed, and ideal battery output. Real flight performance varies due to headwinds, extra cargo or spray liquid weight, climbing turns, cold or very hot weather, and battery age. Always leave extra safety margin before planning a flight.
+              </div>
+            </div>
+
+            <!-- Right Zone: Inputs Control Form -->
+            <form class="calc-controls" data-calc-form novalidate>
+              <div>
+                <h2 style="font-size: 1.4rem; margin-bottom: 0.35rem;">Flight Parameters</h2>
+                <p style="font-size: 0.9rem;">Pick a sample drone profile or enter your own values below, then press Calculate Range.</p>
+              </div>
+
+              <div>
+                <div class="meta-line" style="margin-bottom: 0.5rem;"><span>Quick Drone Presets</span></div>
+                <div class="preset-row">
+                  <button type="button" class="preset-btn" data-preset="mapping">Mapping Quadcopter</button>
+                  <button type="button" class="preset-btn" data-preset="sprayer">Crop Sprayer</button>
+                  <button type="button" class="preset-btn" data-preset="medical">Medical Delivery</button>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <div class="control-label-row">
+                  <label for="capacity-num">Battery capacity</label>
+                  <span class="control-unit-readout" data-readout="capacity">12,000 mAh</span>
+                </div>
+                <div class="control-inputs">
+                  <input id="capacity-range" type="range" min="1000" max="30000" step="500" value="12000" aria-label="Battery capacity slider" />
+                  <input id="capacity-num" type="number" min="100" max="100000" step="100" value="12000" required />
+                </div>
+                <span class="control-hint">Stored electric charge measured in milliampere-hours (mAh).</span>
+              </div>
+
+              <div class="control-group">
+                <div class="control-label-row">
+                  <label for="current-num">Average current consumption</label>
+                  <span class="control-unit-readout" data-readout="current">24,000 mA</span>
+                </div>
+                <div class="control-inputs">
+                  <input id="current-range" type="range" min="5000" max="60000" step="500" value="24000" aria-label="Average current consumption slider" />
+                  <input id="current-num" type="number" min="500" max="150000" step="100" value="24000" required />
+                </div>
+                <span class="control-hint">Higher payload weight makes motors draw more milliamperes (mA).</span>
+              </div>
+
+              <div class="control-group">
+                <div class="control-label-row">
+                  <label for="speed-num">Drone speed</label>
+                  <span class="control-unit-readout" data-readout="speed">36 km/h</span>
+                </div>
+                <div class="control-inputs">
+                  <input id="speed-range" type="range" min="10" max="90" step="1" value="36" aria-label="Drone speed slider" />
+                  <input id="speed-num" type="number" min="1" max="180" step="1" value="36" required />
+                </div>
+                <span class="control-hint">Forward cruising speed in kilometres per hour (km/h).</span>
+              </div>
+
+              <div class="control-group">
+                <div class="control-label-row">
+                  <label for="reserve-num">Safety reserve</label>
+                  <span class="control-unit-readout" data-readout="reserve">20%</span>
+                </div>
+                <div class="control-inputs">
+                  <input id="reserve-range" type="range" min="5" max="50" step="1" value="20" aria-label="Safety reserve percentage slider" />
+                  <input id="reserve-num" type="number" min="0" max="94" step="1" value="20" required />
+                </div>
+                <span class="control-hint">Percentage saved for return-to-home, wind gusts, and gentle landing.</span>
+              </div>
+
+              <div class="form-error" data-calc-error role="alert"></div>
+
+              <div class="calc-actions">
+                <button type="submit" class="btn btn-primary">Calculate Range</button>
+                <button type="button" class="btn btn-secondary" data-calc-reset>Reset</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="/index.html" class="brand-mark" style="display: inline-block; margin-bottom: 0.65rem;">AeroField</a>
+            <p style="font-size: 0.92rem; max-width: 38ch;">
+              An educational project exploring how drone technology supports sustainable agriculture and reliable medical and package delivery.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Pages</h4>
+            <ul class="footer-links">
+              <li><a href="/index.html">Home &amp; Overview</a></li>
+              <li><a href="/use-cases.html">Agriculture &amp; Delivery Use Cases</a></li>
+              <li><a href="/calculator.html">Flight Range Estimator</a></li>
+              <li><a href="/about.html">Future, Safety &amp; Credits</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Equal Project Credits</h4>
+            <p style="font-size: 0.9rem; line-height: 1.6;">
+              Created equally by two Class 9 student collaborators: <strong>Student Author 1</strong> (Research &amp; Case Studies) and <strong>Student Author 2</strong> (Design &amp; Interactive Tools).
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>AeroField · Class 9 Science &amp; Technology Project</span>
+          <span>Educational estimates only · Fly safely and responsibly</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/script.js"></script>
+  </body>
+</html>

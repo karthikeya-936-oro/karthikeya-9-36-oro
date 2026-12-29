@@ -1,0 +1,6 @@
+{
+  "name": "AeroField — Drone Tech in Agriculture & Delivery",
+  "description": "An interactive educational website for Class 9 students explaining how drones are transforming modern agriculture and autonomous delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

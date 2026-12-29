@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Use Cases — AeroField Drone Tech</title>
+    <meta
+      name="description"
+      content="Explore five agriculture and four delivery drone applications with explanations, benefits, real-world examples, and an interactive comparison."
+    />
+    <meta property="og:title" content="Use Cases — AeroField Drone Tech" />
+    <meta
+      property="og:description"
+      content="Explore five agriculture and four delivery drone applications with explanations, benefits, real-world examples, and an interactive comparison."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/index.html" class="brand-mark">AeroField</a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="/index.html" class="nav-link">Home</a>
+          <a href="/use-cases.html" class="nav-link active" aria-current="page">Use Cases</a>
+          <a href="/calculator.html" class="nav-link">Calculator</a>
+          <a href="/about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="header-action">
+          <a href="/calculator.html" class="btn btn-primary btn-sm">Try Estimator</a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            data-mobile-menu-toggle
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Open navigation menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav id="mobile-nav" class="mobile-nav-drawer" aria-label="Mobile navigation">
+      <a href="/index.html">Home</a>
+      <a href="/use-cases.html" class="active" aria-current="page">Use Cases</a>
+      <a href="/calculator.html">Calculator</a>
+      <a href="/about.html">About</a>
+      <a href="/calculator.html" class="btn btn-primary">Try Estimator</a>
+    </nav>
+
+    <main>
+      <!-- Page Intro -->
+      <section class="page-hero topo-band">
+        <div class="container">
+          <div class="page-hero-inner">
+            <div class="meta-line">
+              <span>Field Applications</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>5 Agriculture + 4 Delivery Missions</span>
+            </div>
+            <h1>Real-World Drone Use Cases</h1>
+            <p class="hero-lead">
+              Different jobs require different wings, cameras, and payloads. Filter by sector below, expand any card to read the Class 9 science note behind it, and compare how farm drones differ from delivery drones.
+            </p>
+          </div>
+
+          <div class="page-hero-toolbar">
+            <div class="segmented-bar" role="group" aria-label="Filter use cases by sector">
+              <button type="button" class="seg-btn active" data-uc-filter="all" aria-pressed="true">All Applications (9)</button>
+              <button type="button" class="seg-btn" data-uc-filter="agriculture" aria-pressed="false">Agriculture (5)</button>
+              <button type="button" class="seg-btn" data-uc-filter="delivery" aria-pressed="false">Delivery (4)</button>
+            </div>
+            <a href="#comparison" class="btn btn-secondary btn-sm">Jump to Comparison</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: Agriculture -->
+      <section class="section" id="agriculture" data-uc-section="agriculture">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Part 1 · Precision Farming</span>
+            <h2>Agriculture Applications</h2>
+            <p class="prose-measure">
+              Farmers use drones to turn guesswork into clear visual data—protecting harvests while saving water, fuel, and chemical spray.
+            </p>
+          </div>
+
+          <div class="use-case-grid">
+            <!-- 1. Crop Monitoring -->
+            <article class="use-case-card">
+              <div class="media-frame">
+                <img
+                  src="/src/assets/images/agri_crop_monitoring_1798547987164.jpg"
+                  alt="Survey drone flying over neat green and golden striped corn and wheat farm plots"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="media-fallback"><span>Crop Monitoring Survey Drone</span></div>
+              </div>
+              <div class="use-case-body">
+                <div class="meta-line">
+                  <span>Agriculture</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Application 01</span>
+                </div>
+                <h3>Crop Monitoring</h3>
+                <p>
+                  Survey drones fly pre-set grid paths taking overlapping high-resolution photos that software stitches into one detailed map of an entire farm.
+                </p>
+                <div class="use-case-facts">
+                  <div class="fact-row">
+                    <strong>Key Benefits</strong>
+                    <span>Covers dozens of hectares in 20 minutes; spots animal damage, flooding, or weed patches early without trampling growing rows.</span>
+                  </div>
+                  <div class="fact-row">
+                    <strong>Real-World Example</strong>
+                    <span>Large wheat and paddy farms in Punjab and the American Midwest run weekly drone flights after storms to locate flattened crops quickly.</span>
+                  </div>
+                </div>
+                <button type="button" class="use-case-toggle" data-uc-toggle aria-expanded="false">Read field science note</button>
+              </div>
+              <div class="use-case-drawer">
+                <p><strong>How stitching works:</strong> Each photo overlaps the next by about 70%. The software matches identical landmarks—like fence posts or plant clusters—to build a flat, measurable map called an <em>orthomosaic</em>.</p>
+                <p>Using that map, farmers measure exact damaged area in square metres instead of guessing from the road edge.</p>
+              </div>
+            </article>
+
+            <!-- 2. Precision Spraying -->
+            <article class="use-case-card">
+              <div class="media-frame">
+                <img
+                  src="/src/assets/images/agri_precision_spraying_1798547987005.jpg"
+                  alt="Heavy-duty agricultural hexacopter spraying fine mist accurately onto green soybean rows"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="media-fallback"><span>Precision Spraying Drone</span></div>
+              </div>
+              <div class="use-case-body">
+                <div class="meta-line">
+                  <span>Agriculture</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Application 02</span>
+                </div>
+                <h3>Precision Spraying</h3>
+                <p>
+                  Heavy-lift sprayer drones carry compact liquid tanks and release ultra-fine mist directly onto affected crop zones just 2 to 3 metres above leaves.
+                </p>
+                <div class="use-case-facts">
+                  <div class="fact-row">
+                    <strong>Key Benefits</strong>
+                    <span>Cuts water use dramatically, reduces human chemical exposure, and avoids heavy tractor wheels compacting wet farm soil.</span>
+                  </div>
+                  <div class="fact-row">
+                    <strong>Real-World Example</strong>
+                    <span>Hillside tea estates and Indian cotton farms deploy Kisan Drones to spray uneven terraced plots where tractors cannot safely drive.</span>
+                  </div>
+                </div>
+                <button type="button" class="use-case-toggle" data-uc-toggle aria-expanded="false">Read field science note</button>
+              </div>
+              <div class="use-case-drawer">
+                <p><strong>Downwash effect:</strong> Spinning rotors create a gentle downward column of air. This airflow pushes droplets under leaves where pests often hide—making small amounts of liquid far more effective.</p>
+                <p>Operators always check wind speed first so mist stays on the target crop instead of drifting onto neighbouring fields or water channels.</p>
+              </div>
+            </article>
+
+            <!-- 3. Soil and Field Observation -->
+            <article class="use-case-card">
+              <div class="media-frame">
+                <img
+                  src="/src/assets/images/agri_soil_irrigation_1798547985339.jpg"
+                  alt="Mapping quadcopter flying above freshly plowed brown soil next to irrigated vegetable rows"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="media-fallback"><span>Soil and Field Observation</span></div>
+              </div>
+              <div class="use-case-body">
+                <div class="meta-line">
+                  <span>Agriculture</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Application 03</span>
+                </div>
+                <h3>Soil and Field Observation</h3>
+                <p>
+                  Before planting begins, drones create 3D elevation maps showing low hollows where rainwater collects, sloped ridges prone to erosion, and dry soil strips.
+                </p>
+                <div class="use-case-facts">
+                  <div class="fact-row">
+                    <strong>Key Benefits</strong>
+                    <span>Guides smarter seed placement, drainage trench planning, and targeted fertiliser dosing before a single seed enters the ground.</span>
+                  </div>
+                  <div class="fact-row">
+                    <strong>Real-World Example</strong>
+                    <span>Vineyards and vegetable growers map slopes ahead of monsoon seasons so rainwater drains gently without washing away nutrient-rich topsoil.</span>
+                  </div>
+                </div>
+                <button type="button" class="use-case-toggle" data-uc-toggle aria-expanded="false">Read field science note</button>
+              </div>
+              <div class="use-case-drawer">
+                <p><strong>Photogrammetry basics:</strong> By viewing the same soil mound from slightly different camera angles, computer algorithms calculate height differences down to a few centimetres—similar to how human eyes judge depth.</p>
+              </div>
+            </article>
+
+            <!-- 4. Irrigation Monitoring (Custom Field Moisture SVG Diagram) -->
+            <article class="use-case-card">
+              <div class="media-frame media-svg">
+                <svg viewBox="0 0 480 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aerial thermal moisture map diagram illustrating well-watered zones versus dry irrigation leak zones">
+                  <rect width="480" height="360" fill="#EDF1EB" />
+                  <!-- Field Grid Blocks -->
+                  <g stroke="#FFFFFF" stroke-width="3">
+                    <rect x="34" y="48" width="98" height="108" rx="6" fill="#2A805B" />
+                    <rect x="136" y="48" width="98" height="108" rx="6" fill="#3B936E" />
+                    <rect x="238" y="48" width="98" height="108" rx="6" fill="#D99B4E" />
+                    <rect x="340" y="48" width="106" height="108" rx="6" fill="#C97343" />
+
+                    <rect x="34" y="160" width="98" height="108" rx="6" fill="#1F6B4B" />
+                    <rect x="136" y="160" width="98" height="108" rx="6" fill="#2E8660" />
+                    <rect x="238" y="160" width="98" height="108" rx="6" fill="#63A37D" />
+                    <rect x="340" y="160" width="106" height="108" rx="6" fill="#D99B4E" />
+                  </g>
+                  <!-- Drip pipe lines -->
+                  <g stroke="#14221B" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="5 5">
+                    <line x1="34" y1="84" x2="446" y2="84" />
+                    <line x1="34" y1="124" x2="446" y2="124" />
+                    <line x1="34" y1="196" x2="446" y2="196" />
+                    <line x1="34" y1="236" x2="446" y2="236" />
+                  </g>
+                  <!-- Labels inside blocks -->
+                  <text x="83" y="106" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#FFFFFF">Optimal</text>
+                  <text x="185" y="106" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#FFFFFF">Cool / Wet</text>
+                  <text x="287" y="106" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#14221B">Warming</text>
+                  <text x="393" y="106" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#FFFFFF">Dry Alert</text>
+                  <!-- Leak Marker -->
+                  <circle cx="393" cy="124" r="14" stroke="#FFFFFF" stroke-width="2.5" fill="none" />
+                  <circle cx="393" cy="124" r="4" fill="#FFFFFF" />
+                  <!-- Top Header Bar -->
+                  <text x="34" y="30" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500" fill="#14221B">Thermal Moisture Survey · Field Plot 04</text>
+                  <!-- Legend -->
+                  <rect x="34" y="290" width="412" height="44" rx="6" fill="#FFFFFF" stroke="#D7DED4" />
+                  <rect x="52" y="306" width="14" height="12" rx="2" fill="#1F6B4B" />
+                  <text x="72" y="316" font-family="Plus Jakarta Sans, sans-serif" font-size="11" fill="#415148">Moist (21–24°C)</text>
+                  <rect x="182" y="306" width="14" height="12" rx="2" fill="#D99B4E" />
+                  <text x="202" y="316" font-family="Plus Jakarta Sans, sans-serif" font-size="11" fill="#415148">Needs Check (27°C)</text>
+                  <rect x="322" y="306" width="14" height="12" rx="2" fill="#C97343" />
+                  <text x="342" y="316" font-family="Plus Jakarta Sans, sans-serif" font-size="11" fill="#415148">Blocked Line (31°C)</text>
+                </svg>
+              </div>
+              <div class="use-case-body">
+                <div class="meta-line">
+                  <span>Agriculture</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Application 04</span>
+                </div>
+                <h3>Irrigation Monitoring</h3>
+                <p>
+                  Thermal infrared cameras measure tiny temperature differences across soil and leaves, spotting clogged drip lines or over-watered puddles immediately.
+                </p>
+                <div class="use-case-facts">
+                  <div class="fact-row">
+                    <strong>Key Benefits</strong>
+                    <span>Prevents wasted groundwater, protects roots from waterlogging, and focuses repair crews directly on broken pipes.</span>
+                  </div>
+                  <div class="fact-row">
+                    <strong>Real-World Example</strong>
+                    <span>Orchards in California and drip-irrigated sugarcane belts in Maharashtra use morning thermal flights to detect blocked emitters before leaves wilt.</span>
+                  </div>
+                </div>
+                <button type="button" class="use-case-toggle" data-uc-toggle aria-expanded="false">Read field science note</button>
+              </div>
+              <div class="use-case-drawer">
+                <p><strong>Why dry plants run warmer:</strong> Just as humans cool down by sweating, healthy plants release water vapour through tiny leaf pores called <em>stomata</em> (transpiration). When water is scarce, pores close and leaf temperatures rise quickly.</p>
+              </div>
+            </article>
+
+            <!-- 5. Crop Health Detection (Custom NDVI Light Reflectance SVG) -->
+            <article class="use-case-card">
+              <div class="media-frame media-svg">
+                <svg viewBox="0 0 480 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Educational NDVI light reflectance diagram comparing healthy green leaf versus stressed yellow leaf">
+                  <rect width="480" height="360" fill="#F4F7F3" />
+                  <text x="32" y="32" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500" fill="#14221B">NDVI Light Reflectance Comparison</text>
+
+                  <!-- Healthy Leaf Column -->
+                  <rect x="32" y="54" width="198" height="234" rx="10" fill="#FFFFFF" stroke="#D7DED4" />
+                  <path d="M131 158 C95 144, 88 106, 131 88 C174 106, 167 144, 131 158 Z" fill="#1B6B44" />
+                  <line x1="131" y1="92" x2="131" y2="168" stroke="#E5EFE8" stroke-width="2" />
+                  <text x="131" y="190" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-size="15" font-weight="600" fill="#14221B">Healthy Leaf</text>
+                  <text x="50" y="218" font-family="IBM Plex Mono, monospace" font-size="11" fill="#415148">Visible Red absorbed</text>
+                  <rect x="50" y="226" width="160" height="8" rx="4" fill="#E6EAE4" />
+                  <rect x="50" y="226" width="28" height="8" rx="4" fill="#C44E4E" />
+                  <text x="50" y="254" font-family="IBM Plex Mono, monospace" font-size="11" fill="#415148">Near-IR reflected</text>
+                  <rect x="50" y="262" width="160" height="8" rx="4" fill="#E6EAE4" />
+                  <rect x="50" y="262" width="142" height="8" rx="4" fill="#1B6B44" />
+
+                  <!-- Stressed Leaf Column -->
+                  <rect x="250" y="54" width="198" height="234" rx="10" fill="#FFFFFF" stroke="#D7DED4" />
+                  <path d="M349 158 C313 144, 306 106, 349 88 C392 106, 385 144, 349 158 Z" fill="#C4923B" />
+                  <line x1="349" y1="92" x2="349" y2="168" stroke="#F7EFE1" stroke-width="2" />
+                  <text x="349" y="190" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-size="15" font-weight="600" fill="#14221B">Stressed Leaf</text>
+                  <text x="268" y="218" font-family="IBM Plex Mono, monospace" font-size="11" fill="#415148">Visible Red reflected</text>
+                  <rect x="268" y="226" width="160" height="8" rx="4" fill="#E6EAE4" />
+                  <rect x="268" y="226" width="108" height="8" rx="4" fill="#C44E4E" />
+                  <text x="268" y="254" font-family="IBM Plex Mono, monospace" font-size="11" fill="#415148">Near-IR reflected</text>
+                  <rect x="268" y="262" width="160" height="8" rx="4" fill="#E6EAE4" />
+                  <rect x="268" y="262" width="66" height="8" rx="4" fill="#C4923B" />
+
+                  <!-- Bottom Formula Bar -->
+                  <rect x="32" y="302" width="416" height="36" rx="6" fill="#E5EFE8" stroke="#C5D8CB" />
+                  <text x="240" y="324" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#14221B">NDVI = (Near-IR − Red) / (Near-IR + Red) · Range: −1 to +1</text>
+                </svg>
+              </div>
+              <div class="use-case-body">
+                <div class="meta-line">
+                  <span>Agriculture</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Application 05</span>
+                </div>
+                <h3>Crop Health Detection</h3>
+                <p>
+                  Multispectral sensors read invisible near-infrared light bouncing off plant cells, highlighting fungal infection or nutrient stress days before leaves look yellow.
+                </p>
+                <div class="use-case-facts">
+                  <div class="fact-row">
+                    <strong>Key Benefits</strong>
+                    <span>Stops plant diseases from spreading across the entire field and reduces emergency blanket spraying.</span>
+                  </div>
+                  <div class="fact-row">
+                    <strong>Real-World Example</strong>
+                    <span>Agricultural universities and coffee plantations track chlorophyll levels using NDVI index maps from lightweight fixed-wing drones.</span>
+                  </div>
+                </div>
+                <button type="button" class="use-case-toggle" data-uc-toggle aria-expanded="false">Read field science note</button>
+              </div>
+              <div class="use-case-drawer">
+                <p><strong>What NDVI means:</strong> Healthy green chlorophyll strongly absorbs red sunlight for photosynthesis and reflects near-infrared light. Values near <strong>+0.7 to +0.9</strong> show dense healthy crops; dropping below <strong>+0.3</strong> signals stress or bare soil.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Delivery -->
+      <section class="section section-subtle" id="delivery" data-uc-section="delivery">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker delivery">Part 2 · Autonomous Logistics</span>
+            <h2>Delivery Applications</h2>
+            <p class="prose-measure">
+              Delivery drones bypass traffic, broken bridges, and steep mountain switchbacks to move small, high-value cargo rapidly and cleanly.
+            </p>
+          </div>
+
+          <div class="use-case-grid">
+            <!-- 1. Medical Supply Delivery -->
+            <article class="use-case-card delivery">
+              <div class="media-frame">
+                <img
+                  src="/src/assets/images/delivery_medical_drone_1798547988066.jpg"
+                  alt="Autonomous medical drone carrying an insulated supply box toward a hillside rural clinic"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="media-fallback"><span>Medical Supply Drone Delivery</span></div>
+              </div>
+              <div class="use-case-body">
+                <div class="meta-line">
+                  <span>Delivery</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Application 01</span>
+                </div>
+                <h3>Medical Supply Delivery</h3>
+                <p>
+                  Temperature-controlled drones carry blood packs, vaccines, snake antivenom, and diagnostic samples straight between central labs and countryside clinics.
+                </p>
+                <div class="use-case-facts">
+                  <div class="fact-row">
+                    <strong>Key Benefits</strong>
+                    <span>Saves critical lives during emergencies while keeping vaccines strictly chilled throughout rapid flights.</span>
+                  </div>
+                  <div class="fact-row">
+                    <strong>Real-World Example</strong>
+                    <span>Networks in Rwanda and Ghana—and India’s Medicine from the Sky project in Telangana and Meghalaya—fly vaccines across hills in under 25 minutes.</span>
+                  </div>
+                </div>
+                <button type="button" class="use-case-toggle" data-uc-toggle aria-expanded="false">Read field science note</button>
+              </div>
+              <div class="use-case-drawer">
+                <p><strong>Why parachutes or gentle drops matter:</strong> Blood cells are fragile and can break if shaken roughly. Medical drones either descend gently on a tether or deploy small guided parachutes onto soft clinic drop zones.</p>
+              </div>
+            </article>
+
+            <!-- 2. Package Transportation -->
+            <article class="use-case-card delivery">
+              <div class="media-frame">
+                <img
+                  src="/src/assets/images/delivery_package_drone_1798547985888.jpg"
+                  alt="Quadcopter delivery drone lowering a brown cardboard parcel on a thin tether above a grass clearing"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="media-fallback"><span>Package Transportation Drone</span></div>
+              </div>
+              <div class="use-case-body">
+                <div class="meta-line">
+                  <span>Delivery</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Application 02</span>
+                </div>
+                <h3>Package Transportation</h3>
+                <p>
+                  Compact electric drones transport everyday lightweight parcels—books, electronics parts, or groceries—directly from neighbourhood hubs to backyards.
+                </p>
+                <div class="use-case-facts">
+                  <div class="fact-row">
+                    <strong>Key Benefits</strong>
+                    <span>Lowers road congestion and emissions compared with sending a heavy delivery van for one small 1.5 kg box.</span>
+                  </div>
+                  <div class="fact-row">
+                    <strong>Real-World Example</strong>
+                    <span>Suburban trials in Australia, Ireland, and the United States deliver small parcels by hovering high and lowering them on a thin biodegradable line.</span>
+                  </div>
+                </div>
+                <button type="button" class="use-case-toggle" data-uc-toggle aria-expanded="false">Read field science note</button>
+              </div>
+              <div class="use-case-drawer">
+                <p><strong>Hover tether safety:</strong> By hovering 7 to 10 metres above ground and winching the box down, spinning propellers stay well away from pets, children, and tree branches.</p>
+              </div>
+            </article>
+
+            <!-- 3. Emergency Supply Delivery (Custom Terrain Elevation SVG) -->
+            <article class="use-case-card delivery">
+              <div class="media-frame media-svg">
+                <svg viewBox="0 0 480 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Emergency supply flight diagram bypassing a flooded road bridge to reach a stranded community">
+                  <rect width="480" height="360" fill="#EFF4F8" />
+                  <text x="30" y="32" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500" fill="#14221B">Disaster Relief Route · Road Washed Out</text>
+                  <!-- Mountains & River -->
+                  <path d="M0 248 L 80 185 L 155 248 Z" fill="#CBD8CE" />
+                  <path d="M310 248 L 395 170 L 480 248 Z" fill="#BCCEC0" />
+                  <rect x="0" y="248" width="480" height="112" fill="#E3ECE2" />
+                  <!-- Flooded Gap -->
+                  <rect x="172" y="248" width="136" height="58" fill="#5D98C4" fill-opacity="0.72" />
+                  <path d="M186 270 Q206 262 226 270 T266 270 T296 270" stroke="#FFFFFF" stroke-width="2" />
+                  <path d="M186 288 Q206 280 226 288 T266 288 T296 288" stroke="#FFFFFF" stroke-width="2" />
+                  <text x="240" y="326" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#415148">Blocked Bridge / Flooded Highway</text>
+                  <!-- Drone Bypass Arc -->
+                  <path d="M74 236 Q240 62 406 236" stroke="#0F5C99" stroke-width="2.6" stroke-dasharray="7 6" />
+                  <!-- Nodes -->
+                  <circle cx="74" cy="236" r="8" fill="#1B6B44" />
+                  <text x="74" y="274" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#14221B">Relief Hub</text>
+                  <circle cx="406" cy="236" r="8" fill="#0F5C99" />
+                  <text x="406" y="274" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#14221B">Shelter Zone</text>
+                  <!-- Drone Icon at Apex -->
+                  <g transform="translate(240, 148)">
+                    <rect x="-12" y="-7" width="24" height="14" rx="4" fill="#14221B" />
+                    <line x1="-26" y1="-8" x2="26" y2="-8" stroke="#0F5C99" stroke-width="2.5" stroke-linecap="round" />
+                    <rect x="-8" y="9" width="16" height="11" rx="2" fill="#A45C00" />
+                    <text x="0" y="-18" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#0F5C99">First-Aid &amp; Water</text>
+                  </g>
+                </svg>
+              </div>
+              <div class="use-case-body">
+                <div class="meta-line">
+                  <span>Delivery</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Application 03</span>
+                </div>
+                <h3>Emergency Supply Delivery</h3>
+                <p>
+                  After floods, earthquakes, or landslides cut off roads and bridges, relief teams launch drones with water purifiers, first-aid kits, radios, and emergency rations.
+                </p>
+                <div class="use-case-facts">
+                  <div class="fact-row">
+                    <strong>Key Benefits</strong>
+                    <span>Reaches stranded families rapidly while mapping collapsed bridges and safe paths for rescue boats.</span>
+                  </div>
+                  <div class="fact-row">
+                    <strong>Real-World Example</strong>
+                    <span>Emergency crews during Himalayan landslides and coastal cyclones have deployed drones to drop satellite phones and medicines to cut-off hamlets.</span>
+                  </div>
+                </div>
+                <button type="button" class="use-case-toggle" data-uc-toggle aria-expanded="false">Read field science note</button>
+              </div>
+              <div class="use-case-drawer">
+                <p><strong>Dual mission advantage:</strong> One flight carries life-saving supplies inward while its onboard camera streams live structural imagery back to the command tent so rescue teams know where to walk safely.</p>
+              </div>
+            </article>
+
+            <!-- 4. Remote-Area Delivery (Custom Island / Mountain Waypoint SVG) -->
+            <article class="use-case-card delivery">
+              <div class="media-frame media-svg">
+                <svg viewBox="0 0 480 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Remote area waypoint relay map connecting mainland depot across hills and islands to isolated communities">
+                  <rect width="480" height="360" fill="#ECF2F5" />
+                  <text x="30" y="32" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500" fill="#14221B">Remote Waypoint Relay · Long-Distance Link</text>
+                  <!-- Contour Islands -->
+                  <path d="M22 140 Q74 96 128 148 Q154 202 110 250 Q54 276 26 226 Z" fill="#D5E3D7" stroke="#A7C0AA" stroke-width="1.5" />
+                  <path d="M192 108 Q238 82 280 120 Q296 168 242 184 Q188 176 192 108 Z" fill="#DAE6DB" stroke="#A7C0AA" stroke-width="1.5" />
+                  <path d="M342 182 Q396 146 448 190 Q462 252 408 278 Q340 270 342 182 Z" fill="#D5E3D7" stroke="#A7C0AA" stroke-width="1.5" />
+                  <!-- Direct Relay Flight Lines -->
+                  <line x1="88" y1="186" x2="236" y2="140" stroke="#0F5C99" stroke-width="2.4" stroke-dasharray="6 5" />
+                  <line x1="236" y1="140" x2="402" y2="220" stroke="#0F5C99" stroke-width="2.4" stroke-dasharray="6 5" />
+                  <!-- Nodes -->
+                  <circle cx="88" cy="186" r="8" fill="#1B6B44" />
+                  <text x="88" y="214" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#14221B">Mainland Hub</text>
+                  <circle cx="236" cy="140" r="8" fill="#A45C00" />
+                  <text x="236" y="166" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#14221B">Battery Relay</text>
+                  <circle cx="402" cy="220" r="8" fill="#0F5C99" />
+                  <text x="402" y="248" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#14221B">Outpost Village</text>
+                  <!-- Distance tags -->
+                  <text x="155" y="148" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#0F5C99">14 km</text>
+                  <text x="328" y="168" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#0F5C99">16 km</text>
+                  <!-- Bottom Caption Box -->
+                  <rect x="30" y="294" width="420" height="42" rx="6" fill="#FFFFFF" stroke="#D7DED4" />
+                  <text x="240" y="319" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" fill="#415148">Relay stations swap batteries so drones safely reach distant islands and peaks.</text>
+                </svg>
+              </div>
+              <div class="use-case-body">
+                <div class="meta-line">
+                  <span>Delivery</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Application 04</span>
+                </div>
+                <h3>Remote-Area Delivery</h3>
+                <p>
+                  Small islands, desert clinics, and high-altitude mountain villages often rely on weekly boats or expensive helicopters. Drones bridge that gap affordably.
+                </p>
+                <div class="use-case-facts">
+                  <div class="fact-row">
+                    <strong>Key Benefits</strong>
+                    <span>Delivers mail, spare machine parts, school books, and clinic test kits regularly even where paved roads do not exist.</span>
+                  </div>
+                  <div class="fact-row">
+                    <strong>Real-World Example</strong>
+                    <span>Remote postal routes in Norway, Scottish island mail trials, and mountain hubs in Arunachal Pradesh connect isolated communities consistently.</span>
+                  </div>
+                </div>
+                <button type="button" class="use-case-toggle" data-uc-toggle aria-expanded="false">Read field science note</button>
+              </div>
+              <div class="use-case-drawer">
+                <p><strong>Why hybrid wings help far away:</strong> Long-distance remote routes often use fixed-wing hybrid drones. They lift vertically like a helicopter, then cruise like a small plane—using much less battery per kilometre.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Comparison Section -->
+      <section class="section" id="comparison">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Part 3 · Side-by-Side Analysis</span>
+            <h2>Agriculture vs Delivery Drones</h2>
+            <p class="prose-measure">
+              Switch views below to compare how farm drones and delivery drones are built, flown, and limited by physics.
+            </p>
+          </div>
+
+          <div class="comparison-panel">
+            <div class="comparison-controls">
+              <div class="segmented-bar" role="group" aria-label="Comparison view mode">
+                <button type="button" class="seg-btn active" data-compare-tab="overview" aria-pressed="true">Overview Matrix</button>
+                <button type="button" class="seg-btn" data-compare-tab="design" aria-pressed="false">Drone Design</button>
+                <button type="button" class="seg-btn" data-compare-tab="limits" aria-pressed="false">Impact &amp; Limits</button>
+              </div>
+              <div class="meta-line">
+                <span>Relative engineering emphasis shown below</span>
+              </div>
+            </div>
+
+            <div class="comparison-table-wrap">
+              <table class="comparison-table">
+                <thead>
+                  <tr>
+                    <th>Comparison Point</th>
+                    <th class="agri-col">Agriculture Drones</th>
+                    <th class="delivery-col">Delivery Drones</th>
+                  </tr>
+                </thead>
+                <tbody data-compare-body>
+                  <!-- Filled dynamically by script.js -->
+                </tbody>
+              </table>
+            </div>
+
+            <div class="bar-compare-grid" data-compare-bars aria-live="polite">
+              <!-- Filled dynamically by script.js -->
+            </div>
+          </div>
+
+          <div style="margin-top: 2.25rem; display: flex; flex-wrap: wrap; gap: 0.85rem;">
+            <a href="/calculator.html" class="btn btn-primary">Test Battery Range in Calculator</a>
+            <a href="/about.html" class="btn btn-secondary">Next: Future &amp; Safe Usage</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="/index.html" class="brand-mark" style="display: inline-block; margin-bottom: 0.65rem;">AeroField</a>
+            <p style="font-size: 0.92rem; max-width: 38ch;">
+              An educational project exploring how drone technology supports sustainable agriculture and reliable medical and package delivery.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Pages</h4>
+            <ul class="footer-links">
+              <li><a href="/index.html">Home &amp; Overview</a></li>
+              <li><a href="/use-cases.html">Agriculture &amp; Delivery Use Cases</a></li>
+              <li><a href="/calculator.html">Flight Range Estimator</a></li>
+              <li><a href="/about.html">Future, Safety &amp; Credits</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Equal Project Credits</h4>
+            <p style="font-size: 0.9rem; line-height: 1.6;">
+              Created equally by two Class 9 student collaborators: <strong>Student Author 1</strong> (Research &amp; Case Studies) and <strong>Student Author 2</strong> (Design &amp; Interactive Tools).
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>AeroField · Class 9 Science &amp; Technology Project</span>
+          <span>Educational estimates only · Fly safely and responsibly</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/script.js"></script>
+  </body>
+</html>
